@@ -5,12 +5,3 @@ proxies:
   tls: false
   type: socks5
   username: T2clM0QlM0Q6
-- client-fingerprint: random
-  name: 🇰🇷 韩国|@ripaojiedian
-  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-  port: 36779
-  server: 177.2.20.245
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
-  udp: true
